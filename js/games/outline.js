@@ -7,7 +7,7 @@
   const COMPASS = ['north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest'];
 
   D.Games.outline = {
-    title: 'Outlines', blurb: 'Name that country',
+    title: 'Outlines', blurb: 'worldle',
     answer: day => D.pickDaily(D.COUNTRIES.filter(c => !c.tiny), day, 303),
     clue(guessKey, ans) { const a = D.shapeOf(guessKey).mid, b = D.shapeOf(ans.k).mid, km = D.km(a, b); return { km, turn: bearing(a, b), close: guessKey === ans.k ? 1 : D.clamp(1 - km / FAR, 0, .99) }; },
     mount(root, ctx) {
