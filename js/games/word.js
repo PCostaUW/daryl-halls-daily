@@ -10,7 +10,7 @@
   const KEYS = ['qwertyuiop', 'asdfghjkl', '>zxcvbnm<'], SAY = ['not in the word', 'wrong place', 'right place'];
 
   D.Games.word = {
-    title: 'Five Letters', blurb: 'One word, six guesses',
+    title: 'Five Letters', blurb: 'just wordle',
     answer: day => D.ANSWERS[(((day - 1) % D.ANSWERS.length) + D.ANSWERS.length) % D.ANSWERS.length],
     mount(root, ctx) {
       const st = ctx.state || { guesses: [] }, answer = this.answer(ctx.day), known = new Set(D.ANSWERS);
