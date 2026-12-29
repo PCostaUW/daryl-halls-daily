@@ -3,10 +3,10 @@ window.DHD = {
   // Paste the web config from your Firebase project between the braces.
   // While apiKey is empty the site runs in test mode and saves scores on this device only.
   FIREBASE: {
-    apiKey: "",
-    authDomain: "",
-    projectId: "",
-    appId: ""
+    apiKey: "AIzaSyBNdY28B7KpZmoGHZkcMzAmGCpVHEg4rGc",
+    authDomain: "daryl-halls-daily.firebaseapp.com",
+    projectId: "daryl-halls-daily",
+    appId: "1:636699273124:web:45ad0530ce78958a00c331"
   },
 
   // A new day starts at midnight in this time zone.
