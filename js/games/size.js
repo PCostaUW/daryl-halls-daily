@@ -25,7 +25,7 @@
   const describe = (t, factor) => t.kind === 'area' ? D.num(+(t.km2 * factor * factor).toPrecision(3)) + ' km²' : length(t.m * factor) + (t.kind === 'tall' ? ' tall' : ' across');
 
   D.Games.size = {
-    title: 'To Scale', blurb: 'How big is it, really?',
+    title: 'To Scale', blurb: 'compare sizes of things',
     pairs(day) {
       const p = build(), r = D.rng(day * 7919 + 13), used = new Set(), out = [];
       const landRound = 1 + Math.floor(r() * 4), planetRound = day % 4 === 0 ? (landRound % 4) + 1 : -1;
