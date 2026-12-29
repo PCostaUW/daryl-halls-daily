@@ -7,7 +7,7 @@
   })());
 
   D.Games.map = {
-    title: 'Pinpoint', blurb: 'Five places, one globe',
+    title: 'Pinpoint', blurb: 'basically maptap',
     places(day) { return D.PLACES.map((tier, i) => D.pickDaily(tier, day, 101 + i)); },
     result(st, day) {
       const places = this.places(day);
