@@ -9,7 +9,7 @@
   D.krillionDate = n => D.addDays(D.KRILLION_ANCHOR.date, n - D.KRILLION_ANCHOR.number);
 
   D.Games.krillion = {
-    title: 'Krillion', blurb: 'Play there, paste here',
+    title: 'Krillion', blurb: 'wip, not yet embedded',
     mount(root, ctx) {
       root.innerHTML = '<div class="krill"></div>';
       const box = root.firstChild;
